@@ -1,0 +1,12 @@
+#Base de datos
+Para la base de datos se ha optado por utilizar un servidor de MongoDB, que es una base de datos NoSQL y no relacional gratuita.
+
+La base de datos se encuentra alojada en
+Datos de acceso:
+- Correo: kuroi_kaze@yahoo.es
+- Password: i25p05s84*
+- Grupo: PXW
+
+Datos de administrador:
+- User: ipuerta
+- Pass: aYan4M1
