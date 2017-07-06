@@ -13,6 +13,7 @@ Datos de administrador:
 - Pass: aYan4M1
 
 En cuanto a la aplicación, se encontrará alojada en https://manage.openshift.com/, accediendo con la cuenta de GitHub.
+
 Al registrarse, se ha creado también una cuenta en https://developers.redhat.com con los siguientes datos.
 - Correo: kuroi_kaze@yahoo.es
 - Password: i25p05s84*
