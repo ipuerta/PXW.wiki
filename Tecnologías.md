@@ -12,6 +12,12 @@ Datos de administrador:
 - User: ipuerta
 - Pass: aYan4M1
 
+En cuanto a la aplicación, inicialmente se alojará en local.
+
+
+
+***
+
 En cuanto a la aplicación, se encontrará alojada en https://manage.openshift.com/, accediendo con la cuenta de GitHub.
 
 Al registrarse, se ha creado también una cuenta en https://developers.redhat.com con los siguientes datos.
