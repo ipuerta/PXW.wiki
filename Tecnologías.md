@@ -12,6 +12,8 @@ Datos de administrador:
 - User: ipuerta
 - Pass: aYan4M1
 
+Desde local se utilizará la aplicación Studio 3T para administrar la base de datos.
+
 En cuanto a la aplicación, inicialmente se alojará en local.
 
 
